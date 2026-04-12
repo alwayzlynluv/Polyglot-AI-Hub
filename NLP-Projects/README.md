@@ -1,5 +1,13 @@
-# 🌏Polyglot-Flow-Word-Processor
-An AI-powered CJK writing environment that treats Chinese, Japanese, and Korean as a unified ecosystem. Using an XGBoost classifier (49.76% accuracy) and TF-IDF vectorization, it provides real-time proficiency gauging (HSK/JLPT/TOPIK) and cognate "Twin" suggestions. Features include stroke-complexity analysis and a universal linguistic bridge.
+# 🌏 Polyglot-Flow-Word-Processor
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a92ef6b5-42bd-494a-bdfe-983c6496339d" width="48%" alt="Level Distribution" />
+  <img src="https://github.com/user-attachments/assets/8056ef8f-44f0-42ee-a496-9c874a11a680" width="40%" alt="Gold Words Matrix" />
+  <br>
+  <em>Figure 1: Multilingual Level Distribution (Left) and the CJK "Gold Words" Cognate Bridge (Right)</em>
+</p>
+
+An AI-powered CJK writing environment that treats Chinese, Japanese, and Korean as a unified ecosystem. Using an XGBoost classifier (49.76% accuracy) and TF-IDF vectorization, it provides real-time proficiency gauging (HSK/JLPT/TOPIK) and cognate "Twin" suggestions.
 
 ## 🚀 The Vision
 Most language apps isolate CJK studies. **Polyglot Flow** bridges this gap by identifying **Kanji/Hanzi/Hanja cognates**, allowing users to leverage knowledge in one language to master others. It empowers learners to write naturally while receiving real-time proficiency insights.
@@ -7,7 +15,8 @@ Most language apps isolate CJK studies. **Polyglot Flow** bridges this gap by id
 ## 🛠️ Technical Architecture
 The project implements a complete Machine Learning Lifecycle:
 
-* **Feature Engineering:** * **TF-IDF Vectorization:** Character-level n-grams to capture radical structures.
+* **Feature Engineering:**
+    * **TF-IDF Vectorization:** Character-level n-grams to capture radical structures.
     * **Visual Complexity:** Custom features based on stroke counts and word length.
 * **Model Performance:** Achieved a **49.76% accuracy breakthrough** using an **XGBoost Classifier**, specifically optimized to identify "Advanced" vs. "Beginner" vocabulary tiers.
 * **Universal Bridge:** A cross-lingual search engine that connects 479 "Gold Words" existing across all three datasets.
