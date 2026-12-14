@@ -1,40 +1,78 @@
 # Polyglot AI Hub 🌐🤖
 
-This repository explores the intersection of Natural Language Processing (NLP) and multilingual communication, focusing on building tools that bridge English, Chinese, and Japanese.
+NLP tools for language learners, starting with Chinese, Japanese and Korean. The first project, **Polyglot Flow**, estimates the proficiency level of a piece of writing and suggests related words ("twins") across the three languages.
 
-## 📂 NLP Roadmap
+> **Status:** in progress. Next up: automated tests on every change and a live demo page (see the Roadmap below).
 
-| Category | Project | Focus |
+---
+
+## 📂 Projects
+
+| Project | What it does | Status |
 | :--- | :--- | :--- |
-| **[NLP-Projects](./NLP-Projects)** | [Polyglot Flow Engine](./NLP-Projects/Polyglot-Flow-Word-Processor.ipynb) | Advanced multilingual text processing and translation flows. |
-| **[NLP-Projects](./NLP-Projects)** | *Kanji-to-Speech* | (Planned) Neuromorphic-inspired Japanese character recognition. |
-| **[NLP-Projects](./NLP-Projects)** | *HSK-Level Classifier* | (Planned) NLP model to predict Chinese text difficulty levels. |
+| [Polyglot Flow](./NLP-Projects/Polyglot-Flow-Word-Processor.ipynb) | Scores CJK text by proficiency level (TF-IDF + XGBoost) and suggests cross-language "twin" words. [Full write-up](./NLP-Projects/README.md) | In progress |
+| HSK Level Classifier | Predicts the HSK difficulty level of Chinese text | Planned |
+| Kanji-to-Speech | Recognizes Japanese characters and reads them aloud | Planned |
 
----
+## 🧭 How Polyglot Flow works
 
-## 🛠️ Technical Toolkit
+- **Universal Bridge:** treats Chinese, Japanese and Korean as one connected dataset by linking shared roots: Hanzi (Chinese), Kanji (Japanese) and Hanja (Korean).
+- **Level Gauge:** estimates the proficiency level of any sentence, scaling from single anchor words to whole-dictionary analysis.
+- **Global Intelligence Report:** a "Generate Report" view that shows how a text draws on each of the three languages.
 
-### **Linguistic Capabilities**
-* **English:** Native/Professional
-* **Chinese:** HSK 3 Proficiency
-* **Japanese:** N4 Certified (N3 Candidate)
+Pipeline: load leveled vocabulary lists → vectorize text with TF-IDF → classify the level with XGBoost → suggest related words across languages.
 
-### **NLP & Machine Learning**
-* **Core NLP:** Tokenization, Named Entity Recognition (NER), Sentiment Analysis
-* **Libraries:** HuggingFace Transformers, NLTK, Spacy, SudachiPy (Japanese)
-* **Frameworks:** TensorFlow, PyTorch
+**Current results:** an early baseline of about 50% accuracy (49.76%) at predicting a word's level. Improving it is a main goal of the roadmap.
 
----
+## 🌍 Languages and levels
 
-## 💡 Potential Projects to Add
-To align with your interests in **Embodied AI** and **Robotics**, consider adding these:
+The goal is to cover every level of each language, from beginner to advanced.
 
-1. **Cross-Language Voice Command Parser:** A project that translates natural language commands (English/Japanese) into ROS 2 movement actions for a robot.
-2. **Technical Terminology Extractor:** An NLP tool that scans Japanese robotics research papers and extracts key AI terminology into a structured database.
-3. **Multilingual Chatbot for LYEINANI:** An implementation of a customer service bot for your brand that handles queries in multiple languages using Large Language Models (LLMs).
+| Language | Level scale | Status |
+| :--- | :--- | :--- |
+| Mandarin Chinese | HSK 1–6 | In progress |
+| Japanese | JLPT N5–N1 | In progress |
+| Korean | TOPIK 1–6 | In progress |
+| Cantonese | To be defined | Planned |
+| Swahili | To be defined | Planned |
+| Lingala | To be defined | Planned |
+| Mankon (Cameroon) | To be defined | Planned |
+| European languages (French first) | CEFR A1–C2 | Planned |
 
----
+## ▶️ Run it
 
-## 📈 Goals
-* Implement cross-lingual embeddings for better translation accuracy.
-* Integrate NLP engines with physical edge devices for real-time speech-to-action.
+Open the notebook in Google Colab with the badge at the top of [the notebook](./NLP-Projects/Polyglot-Flow-Word-Processor.ipynb).
+*Coming soon: `requirements.txt` and sample data in `data/`, so it runs anywhere without uploading files.*
+
+## 🛠️ Tech stack
+
+Python · pandas · NumPy · scikit-learn · XGBoost · matplotlib · seaborn · Jupyter / Google Colab
+
+## 🗺️ Roadmap
+
+**Make it production-ready**
+- [ ] Sample data in the repo and a `requirements.txt`
+- [ ] Core code moved out of the notebook into a Python module
+- [ ] Automated data and model tests on every pull request (GitHub Actions CI)
+- [ ] Live demo page on GitHub Pages, rebuilt automatically on every push (CD)
+- [ ] Release v1.0
+
+**Make it smarter**
+- [ ] Raise level-prediction accuracy above the 49.76% baseline
+- [ ] Cross-lingual embeddings for better matches between languages
+- [ ] Better handling of meaning drift in advanced writing
+
+**Add languages**
+- [ ] Cantonese
+- [ ] Swahili, Lingala and Mankon
+- [ ] European languages, starting with French
+
+## 💡 Potential projects
+
+- **Cross-Language Voice Command Parser:** turns spoken commands in English or Japanese into ROS 2 movement actions for a robot.
+- **Technical Terminology Extractor:** scans Japanese robotics research papers and builds a database of key AI terms.
+- **Speech-to-action on edge devices:** runs the language models on small physical devices for real-time voice control.
+
+## 👤 Author
+
+Linda Walton · [GitHub](https://github.com/alwayzlynluv) · [LinkedIn](https://www.linkedin.com/in/linda-walton-30997774/)
