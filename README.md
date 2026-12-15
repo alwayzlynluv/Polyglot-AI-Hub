@@ -41,7 +41,8 @@ The goal is to cover every level of each language, from beginner to advanced.
 
 ## ▶️ Run it
 
-Open the notebook in Google Colab with the badge at the top of [the notebook](./NLP-Projects/Polyglot-Flow-Word-Processor.ipynb).
+Open the notebook in Google Colab with the badge at the top of [the notebook](./NLP-Projects/Polyglot-Flow-Word-Processor.ipynb). You can also open this repo in GitHub Codespaces (Code → Codespaces) to run it in the browser.
+
 *Coming soon: `requirements.txt` and sample data in `data/`, so it runs anywhere without uploading files.*
 
 ## 🛠️ Tech stack
