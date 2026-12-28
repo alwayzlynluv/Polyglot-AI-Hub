@@ -43,7 +43,7 @@ The goal is to cover every level of each language, from beginner to advanced.
 
 Open the notebook in Google Colab with the badge at the top of [the notebook](./NLP-Projects/Polyglot-Flow-Word-Processor.ipynb). You can also open this repo in GitHub Codespaces (Code → Codespaces) to run it in the browser.
 
-*Coming soon: `requirements.txt` and sample data in `data/`, so it runs anywhere without uploading files.*
+The notebook reads small sample word lists from `data/`, so it runs without uploading files. To install the packages, run `pip install -r requirements.txt`.
 
 ## 🛠️ Tech stack
 
@@ -52,8 +52,8 @@ Python · pandas · NumPy · scikit-learn · XGBoost · matplotlib · seaborn ·
 ## 🗺️ Roadmap
 
 **Make it production-ready**
-- [ ] Sample data in the repo and a `requirements.txt`
-- [ ] Core code moved out of the notebook into a Python module
+- [x] Sample data in the repo and a `requirements.txt`
+- [x] Core code moved out of the notebook into a Python module
 - [ ] Automated data and model tests on every pull request (GitHub Actions CI)
 - [ ] Live demo page on GitHub Pages, rebuilt automatically on every push (CD)
 - [ ] Release v1.0
